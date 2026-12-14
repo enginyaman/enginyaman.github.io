@@ -2,7 +2,7 @@
 
 Herkese açık sayfalar (GitHub Pages):
 
-- `minimal-sudoku/privacy.html` — Minimal Sudoku gizlilik politikası
+- `minimal-sudoku/privacy.html` — Prism Sudoku gizlilik politikası
   → https://enginyaman.github.io/minimal-sudoku/privacy.html
 - İleride: `app-ads.txt` (AdMob) bu reponun köküne eklenecek.
 

@@ -3,8 +3,70 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Okur</title>
-  <meta http-equiv="refresh" content="0; url=privacy.html">
+  <title>Okur · Yapps Studio · İletişim</title>
+  <style>
+    :root { color-scheme: light dark; --ink: #16161a; --muted: #5d5d66; --bg: #f6f7fb; --card: #fff; --line: #e3e4ea; --accent: #2f5bea; }
+    @media (prefers-color-scheme: dark) { :root { --ink: #f2f2f5; --muted: #a4a4ad; --bg: #0c0c10; --card: #17171c; --line: #2a2a31; --accent: #8ea7ff; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 28px 24px; margin-bottom: 20px; }
+    h1 { font-size: 28px; margin: 0 0 4px; letter-spacing: -0.02em; }
+    h2 { font-size: 19px; margin: 28px 0 8px; }
+    p, li { color: var(--ink); }
+    .meta { color: var(--muted); margin: 0 0 8px; font-size: 14px; }
+    nav a, a { color: var(--accent); }
+    nav { font-size: 14px; margin-bottom: 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0; }
+    th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+  </style>
 </head>
-<body><p><a href="privacy.html">Gizlilik Politikası / Privacy Policy</a></p></body>
+<body>
+<main>
+  <nav><a href="#tr">Türkçe</a> · <a href="#en">English</a></nav>
+
+  <!-- ===================== TÜRKÇE ===================== -->
+  <section class="card" id="tr" lang="tr">
+    <h1>Okur</h1>
+    <p class="meta">Android için RSS okuyucu · Geliştirici: Yapps Studio</p>
+    <p>Okur, kullanıcının kendi eklediği sitelerin RSS akışlarını tek yerde, sade bir okuma ekranında gösterir. Kendi haber içeriği üretmez; her yazıda içeriğin yayıncısı (kaynak sitenin adı), yayın tarihi ve orijinal yazının bağlantısı gösterilir.</p>
+
+    <h2 id="iletisim">İletişim</h2>
+    <table>
+      <tr><th>Geliştirici</th><td>Yapps Studio</td></tr>
+      <tr><th>E-posta</th><td><a href="mailto:yamanengn@gmail.com">yamanengn@gmail.com</a></td></tr>
+      <tr><th>Web sitesi</th><td><a href="https://enginyaman.github.io/okur/">https://enginyaman.github.io/okur/</a></td></tr>
+    </table>
+    <p>Soru, hata bildirimi ve öneriler için e-posta gönderebilirsiniz. Okur'da gösterilen bir yazının içeriğiyle ilgili talepler için lütfen o yazının yayıncısıyla (kaynak siteyle) iletişime geçin; Okur içerikleri yalnızca kaynağından bağlantılı olarak gösterir.</p>
+
+    <h2>Bağlantılar</h2>
+    <ul>
+      <li><a href="privacy.html">Gizlilik Politikası</a></li>
+      <li><a href="https://kreosus.com/okur">Okur'a destek ol (Kreosus)</a></li>
+    </ul>
+  </section>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <section class="card" id="en" lang="en">
+    <h1>Okur</h1>
+    <p class="meta">RSS reader for Android · Developer: Yapps Studio</p>
+    <p>Okur shows the RSS feeds of websites the user adds, in one place and in a clean reading view. It does not produce its own news content; every article shows its publisher (the source website's name), its publication date and a link to the original article.</p>
+
+    <h2 id="contact">Contact</h2>
+    <table>
+      <tr><th>Developer</th><td>Yapps Studio</td></tr>
+      <tr><th>E-mail</th><td><a href="mailto:yamanengn@gmail.com">yamanengn@gmail.com</a></td></tr>
+      <tr><th>Website</th><td><a href="https://enginyaman.github.io/okur/">https://enginyaman.github.io/okur/</a></td></tr>
+    </table>
+    <p>Please e-mail us with questions, bug reports and suggestions. For requests about the content of an article shown in Okur, please contact that article's publisher (the source website); Okur only shows content with a link to its source.</p>
+
+    <h2>Links</h2>
+    <ul>
+      <li><a href="privacy.html#en">Privacy Policy</a></li>
+      <li><a href="https://kreosus.com/okur">Support Okur (Kreosus)</a></li>
+    </ul>
+  </section>
+</main>
+</body>
 </html>

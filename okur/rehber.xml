@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+<title>Okur Rehberi</title>
+<link>https://enginyaman.github.io/okur/</link>
+<description>Okur kullanım kılavuzu</description>
+<language>tr</language>
+<item>
+<title>Okur'a hoş geldiniz</title>
+<guid isPermaLink="false">okur-rehber-1-hosgeldiniz</guid>
+<media:content url="https://enginyaman.github.io/okur/img/1-hosgeldiniz.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
+<description><![CDATA[<p>Okur, takip ettiğiniz sitelerin yazılarını tek bir akışta toplayan sade bir RSS okuyucudur. Hesap yok, reklam yok; kaynaklarınız ve okuduklarınız yalnızca telefonunuzda kalır.</p>
+<ul><li>Ana sayfadaki kartlar en yeni yazıdan eskiye sıralanır.</li><li>Listeyi aşağı çekerek bütün kaynakları yenileyin.</li><li>Üstteki düğmelerle kategori seçin; <b>Okunmamış</b> düğmesi yalnız yenileri gösterir.</li></ul>
+<p>Bu kılavuz da bir RSS kaynağıdır. İşiniz bitince Kaynaklar sayfasından silebilirsiniz.</p>]]></description>
+</item>
+<item>
+<title>Kaynak ekleme</title>
+<guid isPermaLink="false">okur-rehber-2-kaynak-ekleme</guid>
+<media:content url="https://enginyaman.github.io/okur/img/2-kaynak-ekleme.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
+<description><![CDATA[<p>Sevdiğiniz bir siteyi eklemek için alttaki çubukta <b>⋮ Menü → Kaynak ekle</b>'ye dokunun ve sitenin adresini yazın. Okur RSS akışını kendisi bulur.</p>
+<ul><li>İsterseniz bir kategori yazın; ana sayfada o kategori için bir düğme çıkar.</li><li>Başka bir okuyucudan geliyorsanız <b>OPML içe aktar</b> ile bütün kaynaklarınızı tek seferde taşıyın.</li><li><b>Kaynaklar</b> sekmesinde kategorileri oktan açıp kapatın; bir kaynağı düzenlemek ya da silmek için üzerine basılı tutun.</li></ul>]]></description>
+</item>
+<item>
+<title>Hızlı hareketler</title>
+<guid isPermaLink="false">okur-rehber-3-hareketler</guid>
+<media:content url="https://enginyaman.github.io/okur/img/3-hareketler.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
+<description><![CDATA[<p>Kartlarla dokunmadan da çok şey yapabilirsiniz:</p>
+<ul><li><b>Sağa kaydırın:</b> yazı favorilere eklenir (mavi).</li><li><b>Sola kaydırın:</b> yazı okundu olarak işaretlenir (kırmızı).</li><li><b>Aşağı kaydırdıkça</b> ekranın üstünden çıkan yazılar okundu sayılır.</li><li>Yenilemeden sonra yukarıda yeni yazı varsa <b>↑ Yeni</b> düğmesine dokunup başa dönün.</li></ul>]]></description>
+</item>
+<item>
+<title>Rahat okuma</title>
+<guid isPermaLink="false">okur-rehber-4-okuma</guid>
+<media:content url="https://enginyaman.github.io/okur/img/4-okuma.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
+<description><![CDATA[<p>Bir karta dokunduğunuzda yazının tamamı sade bir okuma ekranında açılır.</p>
+<ul><li>Ekrana bir kez dokunun: alttaki araç çubuğu açılır.</li><li><b>Okuma ayarları</b> simgesinden yazı tipi, tema, yazı boyutu, satır aralığı ve kenar boşluğunu ayarlayın. Kaydırıcının yanındaki <b>−</b> ve <b>+</b> düğmeleri adım adım değiştirir.</li><li>Resme dokunun: tam ekranda büyütüp küçültün.</li><li>Sağa sola kaydırarak yazılar arasında geçin; çift dokunuşla ana sayfaya dönün.</li></ul>]]></description>
+</item>
+<item>
+<title>Temalar</title>
+<guid isPermaLink="false">okur-rehber-5-temalar</guid>
+<media:content url="https://enginyaman.github.io/okur/img/5-temalar.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
+<description><![CDATA[<p>Okur ilk açılışta telefonunuzun karanlık ya da aydınlık ayarını kullanır. <b>⋮ Menü</b>'nün en üstündeki düğmelerle istediğiniz zaman değiştirebilirsiniz.</p>
+<p>Hemen altındaki ince renk şeridinden dört renk temasından birini seçin: <b>Turuncu</b>, <b>Okyanus</b>, <b>Orman</b> ve <b>Lavanta</b>. Seçiminiz kaydedilir.</p>]]></description>
+</item>
+<item>
+<title>Gizlilik ve iletişim</title>
+<guid isPermaLink="false">okur-rehber-6-iletisim</guid>
+<media:content url="https://enginyaman.github.io/okur/img/6-iletisim.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
+<description><![CDATA[<p>Okur'un sunucusu yoktur; hiçbir kişisel veri toplanmaz. Yazılar doğrudan eklediğiniz sitelerden indirilir ve her yazıda yayıncısı, yayın tarihi ve orijinal yazının bağlantısı gösterilir.</p>
+<p>Soru ve önerileriniz için <b>⋮ Menü → Bize ulaşın</b>. Okur'u beğendiyseniz menüdeki <b>Bağış yap</b> düğmesiyle geliştirilmesine destek olabilirsiniz.</p>]]></description>
+</item>
+</channel>
+</rss>

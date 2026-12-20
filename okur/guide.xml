@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+<title>Okur Guide</title>
+<link>https://enginyaman.github.io/okur/</link>
+<description>How to use Okur</description>
+<language>en</language>
+<item>
+<title>Welcome to Okur</title>
+<guid isPermaLink="false">okur-guide-1-hosgeldiniz</guid>
+<media:content url="https://enginyaman.github.io/okur/img/1-hosgeldiniz.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
+<description><![CDATA[<p>Okur is a clean RSS reader that gathers articles from the sites you follow into one feed. No account, no ads; your sources and reading history stay on your phone.</p>
+<ul><li>Cards on the home screen are sorted from newest to oldest.</li><li>Pull the list down to refresh all sources.</li><li>Pick a category with the buttons at the top; <b>Unread</b> shows only new articles.</li></ul>
+<p>This guide is an RSS source too. When you are done, you can delete it on the Sources page.</p>]]></description>
+</item>
+<item>
+<title>Adding sources</title>
+<guid isPermaLink="false">okur-guide-2-kaynak-ekleme</guid>
+<media:content url="https://enginyaman.github.io/okur/img/2-kaynak-ekleme.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
+<description><![CDATA[<p>To add a site you like, tap <b>⋮ Menu → Add source</b> in the bottom bar and type the site's address. Okur finds the RSS feed by itself.</p>
+<ul><li>Optionally type a category; a button for it appears on the home screen.</li><li>Coming from another reader? Use <b>Import OPML</b> to bring all your sources at once.</li><li>On the <b>Sources</b> tab, open and close categories with the arrow; long-press a source to edit or delete it.</li></ul>]]></description>
+</item>
+<item>
+<title>Quick gestures</title>
+<guid isPermaLink="false">okur-guide-3-hareketler</guid>
+<media:content url="https://enginyaman.github.io/okur/img/3-hareketler.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
+<description><![CDATA[<p>You can do a lot with the cards without opening them:</p>
+<ul><li><b>Swipe right:</b> add to favorites (blue).</li><li><b>Swipe left:</b> mark as read (red).</li><li><b>Scrolling down</b> marks the articles that leave the top of the screen as read.</li><li>If new articles arrive above you after a refresh, tap <b>↑ new</b> to jump back to the top.</li></ul>]]></description>
+</item>
+<item>
+<title>Comfortable reading</title>
+<guid isPermaLink="false">okur-guide-4-okuma</guid>
+<media:content url="https://enginyaman.github.io/okur/img/4-okuma.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
+<description><![CDATA[<p>Tap a card to open the full article in a clean reading view.</p>
+<ul><li>Tap the screen once to show the toolbar at the bottom.</li><li>Use <b>Reading settings</b> to change font, theme, text size, line spacing and margins. The <b>−</b> and <b>+</b> buttons next to each slider change it step by step.</li><li>Tap an image to zoom in full screen.</li><li>Swipe left and right to move between articles; double-tap to go back home.</li></ul>]]></description>
+</item>
+<item>
+<title>Themes</title>
+<guid isPermaLink="false">okur-guide-5-temalar</guid>
+<media:content url="https://enginyaman.github.io/okur/img/5-temalar.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
+<description><![CDATA[<p>On first launch Okur follows your phone's dark or light setting. Change it any time with the buttons at the top of the <b>⋮ Menu</b>.</p>
+<p>Use the thin color strip right below to pick one of four color themes: <b>Orange</b>, <b>Ocean</b>, <b>Forest</b> and <b>Lavender</b>. Your choice is saved.</p>]]></description>
+</item>
+<item>
+<title>Privacy and contact</title>
+<guid isPermaLink="false">okur-guide-6-iletisim</guid>
+<media:content url="https://enginyaman.github.io/okur/img/6-iletisim.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
+<description><![CDATA[<p>Okur has no server and collects no personal data. Articles are downloaded directly from the sites you add, and every article shows its publisher, publication date and a link to the original.</p>
+<p>For questions and suggestions, use <b>⋮ Menu → Contact us</b>. If you like Okur, you can support it with the <b>Donate</b> button in the menu.</p>]]></description>
+</item>
+</channel>
+</rss>

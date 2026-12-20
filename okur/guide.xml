@@ -3,50 +3,73 @@
 <channel>
 <title>Okur Guide</title>
 <link>https://enginyaman.github.io/okur/</link>
-<description>How to use Okur</description>
+<description>Okur user guide</description>
 <language>en</language>
 <item>
 <title>Welcome to Okur</title>
 <guid isPermaLink="false">okur-guide-1-hosgeldiniz</guid>
 <media:content url="https://enginyaman.github.io/okur/img/1-hosgeldiniz.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
-<description><![CDATA[<p>Okur is a clean RSS reader that gathers articles from the sites you follow into one feed. No account, no ads; your sources and reading history stay on your phone.</p>
+<description><![CDATA[<p>Okur is a simple RSS reader that gathers articles from the sites you follow into one feed. No account, no ads; your sources and reading history stay on your phone.</p>
 <ul><li>Cards on the home screen are sorted from newest to oldest.</li><li>Pull the list down to refresh all sources.</li><li>Pick a category with the buttons at the top; <b>Unread</b> shows only new articles.</li></ul>
-<p>This guide is an RSS source too. When you are done, you can delete it on the Sources page.</p>]]></description>
+<p>This guide is an RSS source too. When you're done, you can delete it from the Sources page.</p>]]></description>
 </item>
 <item>
 <title>Adding sources</title>
 <guid isPermaLink="false">okur-guide-2-kaynak-ekleme</guid>
 <media:content url="https://enginyaman.github.io/okur/img/2-kaynak-ekleme.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
-<description><![CDATA[<p>To add a site you like, tap <b>⋮ Menu → Add source</b> in the bottom bar and type the site's address. Okur finds the RSS feed by itself.</p>
-<ul><li>Optionally type a category; a button for it appears on the home screen.</li><li>Coming from another reader? Use <b>Import OPML</b> to bring all your sources at once.</li><li>On the <b>Sources</b> tab, open and close categories with the arrow; long-press a source to edit or delete it.</li></ul>]]></description>
+<description><![CDATA[<p>To add a site you like, tap <b>⋮ Menu → Add source</b> in the bottom bar and type the site's address (e.g. <i>nasa.gov</i>). Okur finds the RSS feed by itself.</p>
+<ul><li>Even easier: open the site in your browser and choose <b>Share → Okur</b>; the add-source window opens with that address.</li><li>Optionally type a category; a button for it appears on the home screen.</li><li>Coming from another reader? Use <b>Import OPML</b> to move all your sources at once, and <b>Export OPML</b> to back them up.</li><li>On the <b>Sources</b> tab, expand or collapse categories with the arrow; long-press a source to edit it, delete it or turn on its notifications.</li></ul>]]></description>
 </item>
 <item>
 <title>Quick gestures</title>
 <guid isPermaLink="false">okur-guide-3-hareketler</guid>
 <media:content url="https://enginyaman.github.io/okur/img/3-hareketler.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
-<description><![CDATA[<p>You can do a lot with the cards without opening them:</p>
-<ul><li><b>Swipe right:</b> add to favorites (blue).</li><li><b>Swipe left:</b> mark as read (red).</li><li><b>Scrolling down</b> marks the articles that leave the top of the screen as read.</li><li>If new articles arrive above you after a refresh, tap <b>↑ new</b> to jump back to the top.</li></ul>]]></description>
+<description><![CDATA[<p>You can do a lot with cards without opening them:</p>
+<ul><li><b>Swipe right:</b> add the article to favorites (blue).</li><li><b>Swipe left:</b> mark it as read (red). Your phone gives a light buzz once you pass the threshold.</li><li><b>Long-press:</b> read, favorite, share and <b>mark this and above / below as read</b>.</li><li><b>As you scroll down,</b> articles that leave the top of the screen count as read.</li><li>If new articles arrive above after a refresh, tap <b>↑ New</b> to jump back to the top.</li></ul>]]></description>
 </item>
 <item>
 <title>Comfortable reading</title>
 <guid isPermaLink="false">okur-guide-4-okuma</guid>
 <media:content url="https://enginyaman.github.io/okur/img/4-okuma.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
-<description><![CDATA[<p>Tap a card to open the full article in a clean reading view.</p>
-<ul><li>Tap the screen once to show the toolbar at the bottom.</li><li>Use <b>Reading settings</b> to change font, theme, text size, line spacing and margins. The <b>−</b> and <b>+</b> buttons next to each slider change it step by step.</li><li>Tap an image to zoom in full screen.</li><li>Swipe left and right to move between articles; double-tap to go back home.</li></ul>]]></description>
+<description><![CDATA[<p>Tap a card and the full article opens in a clean reading view, with the publisher, date and estimated reading time at the top.</p>
+<ul><li>Tap the screen once to show the toolbar at the bottom.</li><li>Use the <b>Reading settings</b> icon to change font, theme, text size, brightness, line spacing and margins. The <b>−</b> and <b>+</b> on both sides of each slider change it step by step. Drag the panel down from the top to close it.</li><li>You can also pinch with two fingers to change the text size.</li><li>Tap an image to zoom it full screen.</li><li>Swipe left and right to move between articles; double-tap to go back home.</li></ul>]]></description>
+</item>
+<item>
+<title>Listen, and pick up where you left off</title>
+<guid isPermaLink="false">okur-guide-7-dinle</guid>
+<media:content url="https://enginyaman.github.io/okur/img/7-dinle.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
+<description><![CDATA[<p>A few features make reading easier:</p>
+<ul><li><b>Read aloud:</b> tap the headphones icon in the toolbar and the article is read with your phone's voice, in Turkish or English depending on the text. Tap it again to stop.</li><li><b>Resume:</b> an article you left halfway opens at the same spot.</li><li><b>Volume keys:</b> scroll the page up and down with the volume buttons — great for one-handed reading.</li><li><b>Screen on:</b> the screen doesn't dim while you read.</li></ul>
+<p>Volume-key scrolling and keeping the screen on can be turned off at the bottom of the reading settings panel.</p>]]></description>
+</item>
+<item>
+<title>Search and filters</title>
+<guid isPermaLink="false">okur-guide-8-arama</guid>
+<media:content url="https://enginyaman.github.io/okur/img/8-arama.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
+<description><![CDATA[<p>There's a magnifier at the start of the buttons on the home screen: tap it and type a word. Articles you've read and favorites are searched too.</p>
+<p>Tailor the list in <b>⋮ Menu → Settings</b>:</p>
+<ul><li><b>List view:</b> large cards, a list with small images, or titles only.</li><li><b>Images:</b> always, on Wi-Fi only, or never — save mobile data.</li><li><b>Muted words:</b> articles with words like "football, horoscope" in the title are hidden.</li><li><b>Same story:</b> if the same article comes from several sources, it's shown once.</li></ul>]]></description>
+</item>
+<item>
+<title>In the background and on your home screen</title>
+<guid isPermaLink="false">okur-guide-9-arka-plan</guid>
+<media:content url="https://enginyaman.github.io/okur/img/9-arka-plan.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
+<description><![CDATA[<p>Okur gets things ready even when it's closed:</p>
+<ul><li><b>Background refresh:</b> by default it downloads new articles and full texts every 3 hours, so you can read offline on the subway or a plane. Change the interval or turn it off in <b>⋮ Menu → Settings</b>.</li><li><b>Notifications:</b> long-press an important source and turn on <b>Notify me about new articles</b>; you'll only hear about that source.</li><li><b>Widget:</b> add the Okur widget to your home screen to see the unread count and latest titles.</li></ul>]]></description>
 </item>
 <item>
 <title>Themes</title>
 <guid isPermaLink="false">okur-guide-5-temalar</guid>
 <media:content url="https://enginyaman.github.io/okur/img/5-temalar.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
-<description><![CDATA[<p>On first launch Okur follows your phone's dark or light setting. Change it any time with the buttons at the top of the <b>⋮ Menu</b>.</p>
-<p>Use the thin color strip right below to pick one of four color themes: <b>Orange</b>, <b>Ocean</b>, <b>Forest</b> and <b>Lavender</b>. Your choice is saved.</p>]]></description>
+<description><![CDATA[<p>On first launch Okur follows your phone's dark or light setting. You can switch any time with the buttons at the top of <b>⋮ Menu</b>.</p>
+<p>Right below, the thin color strip lets you pick one of four color themes: <b>Orange</b>, <b>Ocean</b>, <b>Forest</b> and <b>Lavender</b>. Your choice is saved.</p>]]></description>
 </item>
 <item>
 <title>Privacy and contact</title>
 <guid isPermaLink="false">okur-guide-6-iletisim</guid>
 <media:content url="https://enginyaman.github.io/okur/img/6-iletisim.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
 <description><![CDATA[<p>Okur has no server and collects no personal data. Articles are downloaded directly from the sites you add, and every article shows its publisher, publication date and a link to the original.</p>
-<p>For questions and suggestions, use <b>⋮ Menu → Contact us</b>. If you like Okur, you can support it with the <b>Donate</b> button in the menu.</p>]]></description>
+<p>For questions and suggestions: <b>⋮ Menu → Contact us</b>. If you like Okur, you can support its development with the <b>Donate</b> button in the menu.</p>]]></description>
 </item>
 </channel>
 </rss>

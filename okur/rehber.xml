@@ -17,22 +17,45 @@
 <title>Kaynak ekleme</title>
 <guid isPermaLink="false">okur-rehber-2-kaynak-ekleme</guid>
 <media:content url="https://enginyaman.github.io/okur/img/2-kaynak-ekleme.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
-<description><![CDATA[<p>Sevdiğiniz bir siteyi eklemek için alttaki çubukta <b>⋮ Menü → Kaynak ekle</b>'ye dokunun ve sitenin adresini yazın. Okur RSS akışını kendisi bulur.</p>
-<ul><li>İsterseniz bir kategori yazın; ana sayfada o kategori için bir düğme çıkar.</li><li>Başka bir okuyucudan geliyorsanız <b>OPML içe aktar</b> ile bütün kaynaklarınızı tek seferde taşıyın.</li><li><b>Kaynaklar</b> sekmesinde kategorileri oktan açıp kapatın; bir kaynağı düzenlemek ya da silmek için üzerine basılı tutun.</li></ul>]]></description>
+<description><![CDATA[<p>Sevdiğiniz bir siteyi eklemek için alttaki çubukta <b>⋮ Menü → Kaynak ekle</b>'ye dokunun ve sitenin adresini yazın (ör. <i>ntv.com.tr</i>). Okur RSS akışını kendisi bulur.</p>
+<ul><li>Daha da kolayı: tarayıcıda siteyi açıp <b>Paylaş → Okur</b>'u seçin; kaynak ekleme penceresi o adresle açılır.</li><li>İsterseniz bir kategori yazın; ana sayfada o kategori için bir düğme çıkar.</li><li>Başka bir okuyucudan geliyorsanız <b>OPML içe aktar</b> ile bütün kaynaklarınızı tek seferde taşıyın. <b>OPML dışa aktar</b> ile de kaynaklarınızın yedeğini alın.</li><li><b>Kaynaklar</b> sekmesinde kategorileri oktan açıp kapatın; bir kaynağı düzenlemek, silmek ya da bildirimini açmak için üzerine basılı tutun.</li></ul>]]></description>
 </item>
 <item>
 <title>Hızlı hareketler</title>
 <guid isPermaLink="false">okur-rehber-3-hareketler</guid>
 <media:content url="https://enginyaman.github.io/okur/img/3-hareketler.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
 <description><![CDATA[<p>Kartlarla dokunmadan da çok şey yapabilirsiniz:</p>
-<ul><li><b>Sağa kaydırın:</b> yazı favorilere eklenir (mavi).</li><li><b>Sola kaydırın:</b> yazı okundu olarak işaretlenir (kırmızı).</li><li><b>Aşağı kaydırdıkça</b> ekranın üstünden çıkan yazılar okundu sayılır.</li><li>Yenilemeden sonra yukarıda yeni yazı varsa <b>↑ Yeni</b> düğmesine dokunup başa dönün.</li></ul>]]></description>
+<ul><li><b>Sağa kaydırın:</b> yazı favorilere eklenir (mavi).</li><li><b>Sola kaydırın:</b> yazı okundu olarak işaretlenir (kırmızı). Eşik geçilince telefon hafifçe titrer.</li><li><b>Basılı tutun:</b> okundu, favori, paylaş ve <b>buradan yukarısını / aşağısını okundu say</b> seçenekleri açılır.</li><li><b>Aşağı kaydırdıkça</b> ekranın üstünden çıkan yazılar okundu sayılır.</li><li>Yenilemeden sonra yukarıda yeni yazı varsa <b>↑ Yeni</b> düğmesine dokunup başa dönün.</li></ul>]]></description>
 </item>
 <item>
 <title>Rahat okuma</title>
 <guid isPermaLink="false">okur-rehber-4-okuma</guid>
 <media:content url="https://enginyaman.github.io/okur/img/4-okuma.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
-<description><![CDATA[<p>Bir karta dokunduğunuzda yazının tamamı sade bir okuma ekranında açılır.</p>
-<ul><li>Ekrana bir kez dokunun: alttaki araç çubuğu açılır.</li><li><b>Okuma ayarları</b> simgesinden yazı tipi, tema, yazı boyutu, satır aralığı ve kenar boşluğunu ayarlayın. Kaydırıcının yanındaki <b>−</b> ve <b>+</b> düğmeleri adım adım değiştirir.</li><li>Resme dokunun: tam ekranda büyütüp küçültün.</li><li>Sağa sola kaydırarak yazılar arasında geçin; çift dokunuşla ana sayfaya dönün.</li></ul>]]></description>
+<description><![CDATA[<p>Bir karta dokunduğunuzda yazının tamamı sade bir okuma ekranında açılır. Başında yayıncı, tarih ve tahmini okuma süresi yazar.</p>
+<ul><li>Ekrana bir kez dokunun: alttaki araç çubuğu açılır.</li><li><b>Okuma ayarları</b> simgesinden yazı tipi, tema, yazı boyutu, parlaklık, satır aralığı ve kenar boşluğunu ayarlayın. Kaydırıcının iki yanındaki <b>−</b> ve <b>+</b> adım adım değiştirir. Paneli kapatmak için üstünden aşağı çekin.</li><li>Yazı boyutunu iki parmakla da büyütüp küçültebilirsiniz.</li><li>Resme dokunun: tam ekranda büyütüp küçültün.</li><li>Sağa sola kaydırarak yazılar arasında geçin; çift dokunuşla ana sayfaya dönün.</li></ul>]]></description>
+</item>
+<item>
+<title>Dinleyin, kaldığınız yerden devam edin</title>
+<guid isPermaLink="false">okur-rehber-7-dinle</guid>
+<media:content url="https://enginyaman.github.io/okur/img/7-dinle.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
+<description><![CDATA[<p>Okuma ekranında işinizi kolaylaştıran birkaç özellik var:</p>
+<ul><li><b>Sesli okuma:</b> araç çubuğundaki kulaklık simgesine dokunun; yazı telefonunuzun sesiyle okunur. Yazı Türkçeyse Türkçe, İngilizceyse İngilizce ses seçilir. Durdurmak için aynı düğmeye dokunun.</li><li><b>Kaldığınız yerden devam:</b> yarıda bıraktığınız yazı tekrar açıldığında aynı satırdan başlar.</li><li><b>Ses tuşları:</b> sesi kısma/açma tuşlarıyla sayfayı aşağı yukarı kaydırın. Tek elle, yatarken çok rahattır.</li><li><b>Ekran açık:</b> okurken ekran kararmaz.</li></ul>
+<p>Ses tuşları ve ekranın açık kalması okuma ayarları panelinin altından kapatılabilir.</p>]]></description>
+</item>
+<item>
+<title>Arama ve filtreler</title>
+<guid isPermaLink="false">okur-rehber-8-arama</guid>
+<media:content url="https://enginyaman.github.io/okur/img/8-arama.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
+<description><![CDATA[<p>Ana sayfadaki düğmelerin başında bir büyüteç var: dokunun ve bir kelime yazın. Okuduğunuz yazılar ve favoriler de aranır.</p>
+<p><b>⋮ Menü → Ayarlar</b>'da listeyi kendinize göre düzenleyin:</p>
+<ul><li><b>Liste görünümü:</b> büyük kart, küçük görselli liste ya da yalnız başlık.</li><li><b>Görseller:</b> her zaman, yalnız Wi-Fi'de ya da hiçbir zaman. Mobil veriden tasarruf edin.</li><li><b>Sessize alınan kelimeler:</b> "maç, burç" gibi kelimeler başlığında geçen yazılar gösterilmez.</li><li><b>Aynı haber:</b> aynı yazı birden çok kaynaktan gelirse tek kart gösterilir.</li></ul>]]></description>
+</item>
+<item>
+<title>Arka planda ve ana ekranda</title>
+<guid isPermaLink="false">okur-rehber-9-arka-plan</guid>
+<media:content url="https://enginyaman.github.io/okur/img/9-arka-plan.jpg" medium="image" type="image/jpeg" width="1200" height="768"/>
+<description><![CDATA[<p>Okur siz açmadan da hazırlık yapar:</p>
+<ul><li><b>Arka planda yenileme:</b> varsayılan olarak 3 saatte bir yeni yazıları ve tam metinleri indirir. Metroda ya da uçakta internetsiz okuyabilirsiniz. Aralığı <b>⋮ Menü → Ayarlar</b>'dan değiştirin ya da kapatın.</li><li><b>Bildirim:</b> önemli bir kaynağa basılı tutup <b>Yeni yazılarda bildirim gönder</b>'i açın; yalnız o kaynaktan yeni yazı gelince haber verilir.</li><li><b>Widget:</b> ana ekrana Okur widget'ını ekleyin; okunmamış sayısını ve son başlıkları gösterir.</li></ul>]]></description>
 </item>
 <item>
 <title>Temalar</title>
